@@ -5,6 +5,7 @@ def swap(arr, i, j):
     arr[i], arr[j] = arr[j], arr[i]
 
 
+# Quick Sort Implementation
 def quick_sort(arr):
     quick_sort_helper(arr, 0, len(arr) - 1)
 
